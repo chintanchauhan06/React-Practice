@@ -1,0 +1,18 @@
+import withCardLook from './hoc/withCardLook'
+import Alpha from './components/Alpha'
+import Beta from './components/Beta'
+
+function App(){
+
+const WithCardLookAlpha = withCardLook(Alpha)
+const WithCardLookBeta = withCardLook(Beta)
+
+  return (
+    <div>
+      <WithCardLookAlpha user="mkl"/>
+      <WithCardLookBeta/>
+    </div>
+  )
+}
+
+export default App
